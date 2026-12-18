@@ -1,0 +1,61 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 2rem 1.25rem;
+    background: #D5D4E1;
+    color: #26334b;
+    font-family: system-ui, sans-serif;
+}
+
+/* One shared width for headings and body text. */
+.page-content {
+    width: 100%;
+    max-width: 900px;
+    margin-inline: auto;
+    overflow-wrap: anywhere;
+}
+
+.site-header {
+    margin-bottom: 2rem;
+}
+
+h1 {
+    margin: 0 0 1.5rem;
+    font-size: clamp(1.5rem, 3vw, 1.8rem);
+    line-height: 1.2;
+}
+
+h2 {
+    margin: 2rem 0 1rem;
+    font-size: clamp(1.1rem, 2vw, 1.3rem);
+    line-height: 1.35;
+}
+
+.site-header h2 {
+    margin: 0;
+}
+
+p {
+    margin: 0 0 1rem;
+    line-height: 1.6;
+}
+
+a {
+    color: #575184;
+    text-underline-offset: 0.15em;
+}
+
+a:hover,
+a:focus-visible {
+    color: #383255;
+}
+
+/* Slightly less space around the page on small screens. */
+@media (max-width: 600px) {
+    body {
+        padding: 1.25rem 1rem;
+    }
+}
